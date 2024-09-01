@@ -4,6 +4,8 @@ To solve this problem, this node offers two related settings:
 + Option to allow hidden videos to be unloaded automatically.
 + Option to specify when a video is considered as hidden.  By specifying the *intersection threshold*, the video will be unloaded when less visible as this threshold (percentage).
 
+It is easy to check if the automatic unloading of hidden videos works as expected.  You can check that in different ways, for example:
+
 ## Look at the logs
 
 You can test this by scrolling the video in the dashboard out of the visible viewport, and meanwhile have a look at the Debug sidebar (if in this node the log type is set to *"msg"*):
