@@ -10,7 +10,7 @@ This tutorial explains how you can play such streams in your Node-RED dashboard 
 + The RTSP security is not as good as https. encrypted using HTTPS.
 + RTSP streams don't use the http layer, so they can face issues with firewalls and Network Address Translation (NAT). 
 
-Because HTTP Live Streaming (HLS) streaming can solve these issues, we will use such streaming in this tutorial.  Which means our Node-RED flow will setup an RTSP stream with the IP camera, which needs to be converted to a HLS stream to show it inside the dashboard:
+Because HTTP Live Streaming (HLS) streaming can solve these issues, we will use HLS streaming in this tutorial.  Which means our Node-RED flow will setup an RTSP stream with the IP camera, which needs to be converted to a HLS stream to show it inside the dashboard:
 
 ![image](https://github.com/user-attachments/assets/b77a6eeb-3a74-4bf7-a812-f8ddf2201801)
 See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/main/examples/show%20rtsp%20stream.json) here.
