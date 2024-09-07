@@ -13,6 +13,7 @@ This tutorial explains how you can play such streams in your Node-RED dashboard 
 Because HTTP Live Streaming (HLS) streaming can solve these issues, we will use HLS streaming in this tutorial.  Which means our Node-RED flow will setup an RTSP stream with the IP camera, which needs to be converted to a HLS stream to show it inside the dashboard:
 
 ![image](https://github.com/user-attachments/assets/b77a6eeb-3a74-4bf7-a812-f8ddf2201801)
+
 See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/main/examples/show%20rtsp%20stream.json) here.
 
 1. Install FFmpeg on the device where Node-RED is running, which is required for step 2.
