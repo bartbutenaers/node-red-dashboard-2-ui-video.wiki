@@ -28,7 +28,7 @@ See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/m
 
 4. Install the [@kevingodell/node-red-mp4frag](https://github.com/kevinGodell/node-red-mp4frag) node via the Node-RED 'manage pallet' menu.  That node can convert the fragmented mp4 output (from the RTSP client node) into an HLS stream, by generating an m3u8 playlist file and segment files.
 
-5. Enter a sub-path name where your HLS stream should become available:
+5. Enter a sub-path name in the mp4frag node's config screen, where your HLS stream should become available.  In my case it will be *'demo'*:
 
    ![image](https://github.com/user-attachments/assets/e259b6e0-5d69-4c6d-a724-ab75e715e870)
 
