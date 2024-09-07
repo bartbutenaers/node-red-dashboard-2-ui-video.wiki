@@ -18,7 +18,9 @@ See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/m
 
 1. Install FFmpeg on the device where Node-RED is running, which is required for step 2.
 
-2. Install my [node-red-contrib-rtsp-client](https://github.com/bartbutenaers/node-red-contrib-rtsp-client) node, which acts an rtsp client to communicate with your IP camera.  This node uses FFmpeg behind the cover.  Note that this node is not published on npm yet, because its jpeg extraction feature doesn't work yet (which we don't need here).  So at this moment you still need to install it directly from my Github repo.
+2. Install my [node-red-contrib-rtsp-client](https://github.com/bartbutenaers/node-red-contrib-rtsp-client) node, which acts an RTSP client to communicate with your IP camera.  This node uses FFmpeg behind the cover.  
+
+   Note that this node is not published on npm yet, because its jpeg extraction feature doesn't work yet (which we don't need here).  So at this moment you still need to install it directly from my Github repo.
 
 3. Enter the rtsp url from your camera into the node's config screen, and - if required - your camera's username and password:
 
@@ -32,7 +34,9 @@ See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/m
 
    ![image](https://github.com/user-attachments/assets/e259b6e0-5d69-4c6d-a724-ab75e715e870)
 
-   So my HLS playlist file will become available at <my-node-red-base-path>/mp4frag/demo/hls/m3u8.  But if you have streams from multiple IP camera's, you can use here for example *'front_door'* instead of *'demo'*.  Make also sure that http is enabled and socketio disabled.
+   So my HLS playlist file will become available at <my-node-red-base-path>/mp4frag/demo/hls/m3u8.  But if you have streams from multiple IP camera's, you can use here for example *'front_door'* instead of *'demo'*.  
+
+   Make also sure that http is enabled and socketio disabled.
 
 6. Start the RTSP stream.  If everything is fine, the RTSP client node will show the process id (pid) of the FFmpeg background process that is handling the RTSP stream as client.
 
