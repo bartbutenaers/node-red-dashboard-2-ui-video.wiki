@@ -40,10 +40,14 @@ See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/m
 
 6. Start the RTSP stream.  If everything is fine, the RTSP client node will show the process id (pid) of the FFmpeg background process that is handling the RTSP stream as client.
 
+   Have a look at the Node-RED log in case it fails.  You might find there more error related information, like e.g. an incorrect path to the FFmpeg executable.
+
 7. If the RTSP client stream is sending output messages (containing fragmented MP4 buffers), then the status of the mp4frag node will become green.
 
 8. As soon as the mp4frag node has created a HLS m3u8 playlist file, it will send the playlist url to the video ui node.  The (relative) path to the playlist file will be displayed in the status of the function node.
 
 9. Now you should be able to start (auto)playing the HLS stream in your dashboard.
+
+   Have a look at the browser console log in case it fails.  Or in the *'Network'* tabsheet of your browser developer tools, where you can find hints (incorrect url, permission denied, ...).
 
 Note that this is a rather complex process, so lots of things can go wrong...
