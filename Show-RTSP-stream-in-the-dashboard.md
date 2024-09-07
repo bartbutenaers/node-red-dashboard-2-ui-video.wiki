@@ -42,7 +42,7 @@ See [flow](https://github.com/bartbutenaers/node-red-dashboard-2-ui-video/blob/m
 
 7. If the RTSP client stream is sending output messages (containing fragmented MP4 buffers), then the status of the mp4frag node will become green.
 
-8. As soon as the mp4frag node has created a HLS m3u8 playlist file, it will send the playlist url to the video ui node.  The path to the playlist file will be displayed in the status of the function node.
+8. As soon as the mp4frag node has created a HLS m3u8 playlist file, it will send the playlist url to the video ui node.  The (relative) path to the playlist file will be displayed in the status of the function node.
 
 9. Now you should be able to start (auto)playing the HLS stream in your dashboard.
 
