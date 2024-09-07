@@ -1,4 +1,4 @@
-Nowadays most IP camera's offer RTSP streams.  Because that allows RTSP clients to stream audio and video, and also allows them to control the stream (like pause and play):
+Nowadays most IP camera's offer RTSP streams.  Because that allows RTSP clients to stream audio and video, and to control the stream (like pause and play):
 
 ![image](https://github.com/user-attachments/assets/65114af4-7abe-43ad-b437-5afb1497d724)
 
